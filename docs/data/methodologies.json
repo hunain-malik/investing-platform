@@ -1,361 +1,356 @@
 {
-  "updated_at": "2026-12-22T01:49:18Z",
+  "updated_at": "2026-12-22T02:20:01Z",
   "n_samples": 3000,
   "meta_kfold": {
     "k": 5,
     "n_samples": 3000,
-    "signals_emitted": 1176,
-    "correct": 687,
-    "accuracy": 0.5842,
-    "signal_rate": 0.392,
+    "signals_emitted": 1160,
+    "correct": 731,
+    "accuracy": 0.6302,
+    "signal_rate": 0.3867,
     "by_horizon": {
-      "20": {
-        "signals": 35,
-        "correct": 12,
-        "accuracy": 0.3429
-      },
       "30": {
-        "signals": 59,
-        "correct": 28,
-        "accuracy": 0.4746
+        "signals": 162,
+        "correct": 101,
+        "accuracy": 0.6235
       },
       "45": {
-        "signals": 101,
-        "correct": 52,
-        "accuracy": 0.5149
+        "signals": 34,
+        "correct": 16,
+        "accuracy": 0.4706
       },
       "60": {
-        "signals": 165,
-        "correct": 93,
-        "accuracy": 0.5636
+        "signals": 185,
+        "correct": 108,
+        "accuracy": 0.5838
       },
       "90": {
-        "signals": 148,
-        "correct": 82,
-        "accuracy": 0.5541
+        "signals": 104,
+        "correct": 56,
+        "accuracy": 0.5385
       },
       "120": {
-        "signals": 93,
-        "correct": 52,
-        "accuracy": 0.5591
+        "signals": 42,
+        "correct": 17,
+        "accuracy": 0.4048
       },
       "180": {
-        "signals": 110,
-        "correct": 67,
-        "accuracy": 0.6091
+        "signals": 159,
+        "correct": 112,
+        "accuracy": 0.7044
       },
       "252": {
-        "signals": 161,
-        "correct": 98,
-        "accuracy": 0.6087
+        "signals": 162,
+        "correct": 105,
+        "accuracy": 0.6481
       },
       "504": {
-        "signals": 133,
-        "correct": 87,
-        "accuracy": 0.6541
+        "signals": 138,
+        "correct": 94,
+        "accuracy": 0.6812
       },
       "1260": {
-        "signals": 171,
-        "correct": 116,
-        "accuracy": 0.6784
+        "signals": 174,
+        "correct": 122,
+        "accuracy": 0.7011
       }
     },
     "by_regime": {
       "bull": {
-        "signals": 751,
-        "correct": 392,
-        "accuracy": 0.522
-      },
-      "unknown": {
-        "signals": 328,
-        "correct": 221,
-        "accuracy": 0.6738
+        "signals": 714,
+        "correct": 405,
+        "accuracy": 0.5672
       },
       "choppy": {
-        "signals": 66,
-        "correct": 52,
-        "accuracy": 0.7879
+        "signals": 84,
+        "correct": 62,
+        "accuracy": 0.7381
+      },
+      "unknown": {
+        "signals": 321,
+        "correct": 236,
+        "accuracy": 0.7352
       },
       "bear": {
-        "signals": 31,
-        "correct": 22,
-        "accuracy": 0.7097
+        "signals": 41,
+        "correct": 28,
+        "accuracy": 0.6829
       }
     },
     "by_direction": {
-      "down": {
-        "signals": 205,
-        "correct": 70,
-        "accuracy": 0.3415
-      },
       "up": {
-        "signals": 971,
-        "correct": 617,
-        "accuracy": 0.6354
+        "signals": 968,
+        "correct": 654,
+        "accuracy": 0.6756
+      },
+      "down": {
+        "signals": 192,
+        "correct": 77,
+        "accuracy": 0.401
       }
     }
   },
   "meta_kfold_sector_aware": {
     "k": 5,
     "n_samples": 3000,
-    "signals_emitted": 1102,
-    "correct": 601,
-    "accuracy": 0.5454,
-    "signal_rate": 0.3673,
+    "signals_emitted": 1299,
+    "correct": 762,
+    "accuracy": 0.5866,
+    "signal_rate": 0.433,
     "by_horizon": {
-      "1260": {
-        "signals": 100,
-        "correct": 69,
-        "accuracy": 0.69
-      },
       "252": {
-        "signals": 93,
-        "correct": 53,
-        "accuracy": 0.5699
-      },
-      "45": {
-        "signals": 89,
-        "correct": 45,
-        "accuracy": 0.5056
-      },
-      "504": {
-        "signals": 81,
-        "correct": 52,
-        "accuracy": 0.642
-      },
-      "180": {
-        "signals": 91,
-        "correct": 62,
-        "accuracy": 0.6813
-      },
-      "60": {
-        "signals": 110,
-        "correct": 62,
-        "accuracy": 0.5636
-      },
-      "10": {
-        "signals": 78,
-        "correct": 34,
-        "accuracy": 0.4359
-      },
-      "90": {
-        "signals": 92,
-        "correct": 50,
-        "accuracy": 0.5435
-      },
-      "20": {
-        "signals": 91,
-        "correct": 42,
-        "accuracy": 0.4615
+        "signals": 106,
+        "correct": 69,
+        "accuracy": 0.6509
       },
       "5": {
-        "signals": 85,
-        "correct": 33,
-        "accuracy": 0.3882
-      },
-      "30": {
-        "signals": 111,
-        "correct": 55,
-        "accuracy": 0.4955
-      },
-      "120": {
-        "signals": 81,
-        "correct": 44,
-        "accuracy": 0.5432
-      }
-    },
-    "by_regime": {
-      "bull": {
-        "signals": 755,
-        "correct": 387,
-        "accuracy": 0.5126
-      },
-      "unknown": {
-        "signals": 250,
-        "correct": 145,
-        "accuracy": 0.58
-      },
-      "choppy": {
-        "signals": 59,
-        "correct": 43,
-        "accuracy": 0.7288
-      },
-      "bear": {
-        "signals": 38,
-        "correct": 26,
-        "accuracy": 0.6842
-      }
-    },
-    "by_direction": {
-      "down": {
-        "signals": 145,
-        "correct": 52,
-        "accuracy": 0.3586
-      },
-      "up": {
-        "signals": 957,
-        "correct": 549,
-        "accuracy": 0.5737
-      }
-    },
-    "by_sector": {
-      "Communication Services": {
-        "signals": 119,
-        "correct": 67,
-        "accuracy": 0.563
-      },
-      "Technology": {
-        "signals": 394,
-        "correct": 220,
-        "accuracy": 0.5584
-      },
-      "Utilities": {
-        "signals": 122,
-        "correct": 76,
-        "accuracy": 0.623
-      },
-      "Real Estate": {
-        "signals": 44,
-        "correct": 19,
-        "accuracy": 0.4318
-      },
-      "Financial Services": {
-        "signals": 29,
-        "correct": 16,
-        "accuracy": 0.5517
-      },
-      "Healthcare": {
-        "signals": 77,
-        "correct": 36,
-        "accuracy": 0.4675
-      },
-      "EQUITY": {
-        "signals": 4,
-        "correct": 3,
-        "accuracy": 0.75
-      },
-      "Industrials": {
-        "signals": 154,
-        "correct": 91,
-        "accuracy": 0.5909
-      },
-      "Energy": {
-        "signals": 36,
-        "correct": 15,
-        "accuracy": 0.4167
-      },
-      "ETF / Fund": {
-        "signals": 12,
-        "correct": 7,
-        "accuracy": 0.5833
-      },
-      "Consumer Cyclical": {
         "signals": 98,
         "correct": 46,
         "accuracy": 0.4694
       },
+      "90": {
+        "signals": 111,
+        "correct": 65,
+        "accuracy": 0.5856
+      },
+      "20": {
+        "signals": 109,
+        "correct": 50,
+        "accuracy": 0.4587
+      },
+      "60": {
+        "signals": 112,
+        "correct": 68,
+        "accuracy": 0.6071
+      },
+      "1260": {
+        "signals": 124,
+        "correct": 90,
+        "accuracy": 0.7258
+      },
+      "45": {
+        "signals": 101,
+        "correct": 55,
+        "accuracy": 0.5446
+      },
+      "10": {
+        "signals": 96,
+        "correct": 40,
+        "accuracy": 0.4167
+      },
+      "180": {
+        "signals": 109,
+        "correct": 77,
+        "accuracy": 0.7064
+      },
+      "120": {
+        "signals": 122,
+        "correct": 66,
+        "accuracy": 0.541
+      },
+      "30": {
+        "signals": 111,
+        "correct": 69,
+        "accuracy": 0.6216
+      },
+      "504": {
+        "signals": 100,
+        "correct": 67,
+        "accuracy": 0.67
+      }
+    },
+    "by_regime": {
+      "bull": {
+        "signals": 852,
+        "correct": 466,
+        "accuracy": 0.5469
+      },
+      "unknown": {
+        "signals": 321,
+        "correct": 207,
+        "accuracy": 0.6449
+      },
+      "choppy": {
+        "signals": 79,
+        "correct": 55,
+        "accuracy": 0.6962
+      },
+      "bear": {
+        "signals": 47,
+        "correct": 34,
+        "accuracy": 0.7234
+      }
+    },
+    "by_direction": {
+      "up": {
+        "signals": 1100,
+        "correct": 673,
+        "accuracy": 0.6118
+      },
+      "down": {
+        "signals": 199,
+        "correct": 89,
+        "accuracy": 0.4472
+      }
+    },
+    "by_sector": {
+      "Technology": {
+        "signals": 474,
+        "correct": 274,
+        "accuracy": 0.5781
+      },
+      "Healthcare": {
+        "signals": 55,
+        "correct": 33,
+        "accuracy": 0.6
+      },
+      "Financial Services": {
+        "signals": 64,
+        "correct": 40,
+        "accuracy": 0.625
+      },
+      "Industrials": {
+        "signals": 213,
+        "correct": 130,
+        "accuracy": 0.6103
+      },
+      "Real Estate": {
+        "signals": 130,
+        "correct": 76,
+        "accuracy": 0.5846
+      },
+      "Communication Services": {
+        "signals": 115,
+        "correct": 70,
+        "accuracy": 0.6087
+      },
       "Basic Materials": {
-        "signals": 11,
-        "correct": 4,
-        "accuracy": 0.3636
+        "signals": 138,
+        "correct": 80,
+        "accuracy": 0.5797
+      },
+      "ETF / Fund": {
+        "signals": 10,
+        "correct": 7,
+        "accuracy": 0.7
       },
       "Consumer Defensive": {
-        "signals": 2,
-        "correct": 1,
+        "signals": 10,
+        "correct": 7,
+        "accuracy": 0.7
+      },
+      "Utilities": {
+        "signals": 16,
+        "correct": 8,
         "accuracy": 0.5
+      },
+      "EQUITY": {
+        "signals": 4,
+        "correct": 4,
+        "accuracy": 1.0
+      },
+      "Consumer Cyclical": {
+        "signals": 66,
+        "correct": 30,
+        "accuracy": 0.4545
+      },
+      "Energy": {
+        "signals": 4,
+        "correct": 3,
+        "accuracy": 0.75
       }
     },
     "method": "sector_aware"
   },
   "numerical_model_kfold": {
     "k": 5,
-    "n_samples": 2793,
-    "signals_emitted": 2676,
-    "correct": 1734,
-    "accuracy": 0.648,
-    "signal_rate": 0.9581,
+    "n_samples": 2795,
+    "signals_emitted": 2638,
+    "correct": 1777,
+    "accuracy": 0.6736,
+    "signal_rate": 0.9438,
     "by_horizon": {
       "5": {
-        "signals": 169,
-        "correct": 89,
-        "accuracy": 0.5266
+        "signals": 178,
+        "correct": 109,
+        "accuracy": 0.6124
       },
       "10": {
-        "signals": 206,
-        "correct": 108,
-        "accuracy": 0.5243
+        "signals": 183,
+        "correct": 105,
+        "accuracy": 0.5738
       },
       "20": {
-        "signals": 219,
-        "correct": 126,
-        "accuracy": 0.5753
+        "signals": 209,
+        "correct": 129,
+        "accuracy": 0.6172
       },
       "30": {
-        "signals": 230,
-        "correct": 141,
-        "accuracy": 0.613
+        "signals": 241,
+        "correct": 149,
+        "accuracy": 0.6183
       },
       "45": {
-        "signals": 215,
-        "correct": 120,
-        "accuracy": 0.5581
+        "signals": 219,
+        "correct": 141,
+        "accuracy": 0.6438
       },
       "60": {
-        "signals": 231,
-        "correct": 143,
-        "accuracy": 0.619
+        "signals": 217,
+        "correct": 137,
+        "accuracy": 0.6313
       },
       "90": {
-        "signals": 218,
-        "correct": 142,
-        "accuracy": 0.6514
+        "signals": 231,
+        "correct": 150,
+        "accuracy": 0.6494
       },
       "120": {
-        "signals": 231,
-        "correct": 141,
-        "accuracy": 0.6104
+        "signals": 228,
+        "correct": 144,
+        "accuracy": 0.6316
       },
       "180": {
-        "signals": 254,
-        "correct": 187,
-        "accuracy": 0.7362
+        "signals": 222,
+        "correct": 176,
+        "accuracy": 0.7928
       },
       "252": {
-        "signals": 243,
-        "correct": 176,
-        "accuracy": 0.7243
+        "signals": 234,
+        "correct": 161,
+        "accuracy": 0.688
       },
       "504": {
-        "signals": 217,
-        "correct": 159,
-        "accuracy": 0.7327
+        "signals": 227,
+        "correct": 166,
+        "accuracy": 0.7313
       },
       "1260": {
-        "signals": 243,
-        "correct": 202,
-        "accuracy": 0.8313
+        "signals": 249,
+        "correct": 210,
+        "accuracy": 0.8434
       }
     },
     "by_regime": {
       "bull": {
-        "signals": 1355,
-        "correct": 818,
-        "accuracy": 0.6037
+        "signals": 1328,
+        "correct": 846,
+        "accuracy": 0.637
       },
       "unknown": {
-        "signals": 1035,
-        "correct": 702,
-        "accuracy": 0.6783
+        "signals": 1029,
+        "correct": 713,
+        "accuracy": 0.6929
       },
       "choppy": {
-        "signals": 207,
-        "correct": 152,
-        "accuracy": 0.7343
+        "signals": 210,
+        "correct": 162,
+        "accuracy": 0.7714
       },
       "bear": {
-        "signals": 79,
-        "correct": 62,
-        "accuracy": 0.7848
+        "signals": 71,
+        "correct": 56,
+        "accuracy": 0.7887
       }
     },
     "calibration": [
@@ -369,48 +364,48 @@
       {
         "confidence_lo": 0.1,
         "confidence_hi": 0.2,
-        "n": 249,
-        "correct": 153,
-        "accuracy": 0.6145
+        "n": 250,
+        "correct": 133,
+        "accuracy": 0.532
       },
       {
         "confidence_lo": 0.2,
         "confidence_hi": 0.3,
-        "n": 818,
-        "correct": 507,
-        "accuracy": 0.6198
+        "n": 416,
+        "correct": 260,
+        "accuracy": 0.625
       },
       {
         "confidence_lo": 0.3,
         "confidence_hi": 0.5,
-        "n": 1600,
-        "correct": 1072,
-        "accuracy": 0.67
+        "n": 1829,
+        "correct": 1277,
+        "accuracy": 0.6982
       },
       {
         "confidence_lo": 0.5,
         "confidence_hi": 1.01,
-        "n": 9,
-        "correct": 2,
-        "accuracy": 0.2222
+        "n": 143,
+        "correct": 107,
+        "accuracy": 0.7483
       }
     ],
     "model_coefficients": {
-      "ret_5d": -0.0141,
-      "ret_20d": -0.1686,
-      "ret_60d": 0.0647,
-      "rsi_14": -0.0069,
-      "macd_hist_norm": 0.2446,
-      "dist_sma_20": -0.2018,
-      "dist_sma_50": 0.0756,
-      "dist_sma_200": -0.0713,
-      "vol_20d": 0.0956,
-      "atr_ratio": -0.182,
-      "vol_z_20": -0.0581,
-      "bb_bandwidth": -0.1079,
-      "rel_strength_20": 0.1072
+      "ret_5d": 0.0108,
+      "ret_20d": -0.4934,
+      "ret_60d": 0.083,
+      "rsi_14": 0.1198,
+      "macd_hist_norm": 0.1249,
+      "dist_sma_20": -0.2809,
+      "dist_sma_50": 0.0289,
+      "dist_sma_200": -0.1492,
+      "vol_20d": 0.3024,
+      "atr_ratio": -0.4297,
+      "vol_z_20": 0.007,
+      "bb_bandwidth": -0.1809,
+      "rel_strength_20": 0.5094
     },
-    "model_intercept": 0.6031,
+    "model_intercept": 0.6819,
     "feature_names": [
       "ret_5d",
       "ret_20d",
@@ -435,70 +430,70 @@
     "all": {
       "description": "All patterns combined \u2014 baseline ensemble",
       "samples_applicable": 3000,
-      "signals_emitted": 2651,
-      "correct": 1359,
-      "accuracy": 0.5126,
-      "signal_rate": 0.8837,
+      "signals_emitted": 2675,
+      "correct": 1388,
+      "accuracy": 0.5189,
+      "signal_rate": 0.8917,
       "by_horizon": {
         "5": {
-          "signals": 207,
-          "correct": 87,
-          "accuracy": 0.4203
+          "signals": 217,
+          "correct": 88,
+          "accuracy": 0.4055
         },
         "10": {
-          "signals": 230,
-          "correct": 109,
-          "accuracy": 0.4739
+          "signals": 207,
+          "correct": 83,
+          "accuracy": 0.401
         },
         "20": {
-          "signals": 230,
-          "correct": 109,
-          "accuracy": 0.4739
+          "signals": 225,
+          "correct": 95,
+          "accuracy": 0.4222
         },
         "30": {
           "signals": 236,
-          "correct": 118,
-          "accuracy": 0.5
+          "correct": 130,
+          "accuracy": 0.5508
         },
         "45": {
-          "signals": 204,
-          "correct": 110,
-          "accuracy": 0.5392
+          "signals": 226,
+          "correct": 108,
+          "accuracy": 0.4779
         },
         "60": {
-          "signals": 224,
-          "correct": 117,
-          "accuracy": 0.5223
+          "signals": 228,
+          "correct": 124,
+          "accuracy": 0.5439
         },
         "90": {
-          "signals": 215,
-          "correct": 112,
-          "accuracy": 0.5209
+          "signals": 219,
+          "correct": 113,
+          "accuracy": 0.516
         },
         "120": {
-          "signals": 216,
-          "correct": 108,
-          "accuracy": 0.5
+          "signals": 234,
+          "correct": 111,
+          "accuracy": 0.4744
         },
         "180": {
-          "signals": 237,
-          "correct": 126,
-          "accuracy": 0.5316
+          "signals": 212,
+          "correct": 137,
+          "accuracy": 0.6462
         },
         "252": {
-          "signals": 230,
-          "correct": 122,
-          "accuracy": 0.5304
+          "signals": 227,
+          "correct": 134,
+          "accuracy": 0.5903
         },
         "504": {
-          "signals": 193,
-          "correct": 109,
-          "accuracy": 0.5648
+          "signals": 207,
+          "correct": 116,
+          "accuracy": 0.5604
         },
         "1260": {
-          "signals": 229,
-          "correct": 132,
-          "accuracy": 0.5764
+          "signals": 237,
+          "correct": 149,
+          "accuracy": 0.6287
         }
       },
       "pruned": false
@@ -506,70 +501,70 @@
     "trend_following": {
       "description": "SMA/MACD/Ichimoku crossovers + multi-timeframe alignment + relative strength",
       "samples_applicable": 3000,
-      "signals_emitted": 2372,
-      "correct": 1234,
-      "accuracy": 0.5202,
-      "signal_rate": 0.7907,
+      "signals_emitted": 2392,
+      "correct": 1256,
+      "accuracy": 0.5251,
+      "signal_rate": 0.7973,
       "by_horizon": {
         "5": {
-          "signals": 190,
-          "correct": 79,
-          "accuracy": 0.4158
+          "signals": 194,
+          "correct": 75,
+          "accuracy": 0.3866
         },
         "10": {
-          "signals": 205,
-          "correct": 92,
-          "accuracy": 0.4488
+          "signals": 181,
+          "correct": 69,
+          "accuracy": 0.3812
         },
         "20": {
-          "signals": 211,
-          "correct": 101,
-          "accuracy": 0.4787
+          "signals": 204,
+          "correct": 89,
+          "accuracy": 0.4363
         },
         "30": {
-          "signals": 213,
-          "correct": 106,
-          "accuracy": 0.4977
+          "signals": 215,
+          "correct": 120,
+          "accuracy": 0.5581
         },
         "45": {
-          "signals": 183,
-          "correct": 87,
-          "accuracy": 0.4754
+          "signals": 199,
+          "correct": 100,
+          "accuracy": 0.5025
         },
         "60": {
-          "signals": 201,
-          "correct": 110,
-          "accuracy": 0.5473
+          "signals": 195,
+          "correct": 105,
+          "accuracy": 0.5385
         },
         "90": {
-          "signals": 190,
-          "correct": 100,
-          "accuracy": 0.5263
+          "signals": 197,
+          "correct": 105,
+          "accuracy": 0.533
         },
         "120": {
-          "signals": 187,
-          "correct": 99,
-          "accuracy": 0.5294
+          "signals": 216,
+          "correct": 106,
+          "accuracy": 0.4907
         },
         "180": {
-          "signals": 210,
-          "correct": 109,
-          "accuracy": 0.519
+          "signals": 196,
+          "correct": 125,
+          "accuracy": 0.6378
         },
         "252": {
-          "signals": 207,
-          "correct": 124,
-          "accuracy": 0.599
+          "signals": 210,
+          "correct": 127,
+          "accuracy": 0.6048
         },
         "504": {
-          "signals": 168,
-          "correct": 102,
-          "accuracy": 0.6071
+          "signals": 180,
+          "correct": 107,
+          "accuracy": 0.5944
         },
         "1260": {
-          "signals": 207,
-          "correct": 125,
-          "accuracy": 0.6039
+          "signals": 205,
+          "correct": 128,
+          "accuracy": 0.6244
         }
       },
       "pruned": false
@@ -577,70 +572,70 @@
     "mean_reversion": {
       "description": "RSI/Stochastic extremes, Bollinger squeezes, doji at S/R, volume dry-up/dry-top",
       "samples_applicable": 3000,
-      "signals_emitted": 1403,
-      "correct": 598,
-      "accuracy": 0.4262,
-      "signal_rate": 0.4677,
+      "signals_emitted": 1476,
+      "correct": 632,
+      "accuracy": 0.4282,
+      "signal_rate": 0.492,
       "by_horizon": {
         "5": {
-          "signals": 108,
-          "correct": 46,
-          "accuracy": 0.4259
+          "signals": 118,
+          "correct": 50,
+          "accuracy": 0.4237
         },
         "10": {
-          "signals": 129,
-          "correct": 53,
-          "accuracy": 0.4109
+          "signals": 112,
+          "correct": 43,
+          "accuracy": 0.3839
         },
         "20": {
-          "signals": 109,
-          "correct": 38,
-          "accuracy": 0.3486
+          "signals": 119,
+          "correct": 41,
+          "accuracy": 0.3445
         },
         "30": {
-          "signals": 124,
-          "correct": 55,
-          "accuracy": 0.4435
+          "signals": 140,
+          "correct": 60,
+          "accuracy": 0.4286
         },
         "45": {
-          "signals": 118,
-          "correct": 62,
-          "accuracy": 0.5254
+          "signals": 119,
+          "correct": 52,
+          "accuracy": 0.437
         },
         "60": {
-          "signals": 109,
-          "correct": 48,
-          "accuracy": 0.4404
+          "signals": 124,
+          "correct": 63,
+          "accuracy": 0.5081
         },
         "90": {
-          "signals": 115,
-          "correct": 56,
-          "accuracy": 0.487
+          "signals": 118,
+          "correct": 51,
+          "accuracy": 0.4322
         },
         "120": {
-          "signals": 128,
+          "signals": 122,
           "correct": 57,
-          "accuracy": 0.4453
+          "accuracy": 0.4672
         },
         "180": {
-          "signals": 130,
-          "correct": 59,
-          "accuracy": 0.4538
+          "signals": 126,
+          "correct": 52,
+          "accuracy": 0.4127
         },
         "252": {
-          "signals": 119,
-          "correct": 48,
-          "accuracy": 0.4034
+          "signals": 132,
+          "correct": 55,
+          "accuracy": 0.4167
         },
         "504": {
-          "signals": 100,
-          "correct": 39,
-          "accuracy": 0.39
+          "signals": 112,
+          "correct": 48,
+          "accuracy": 0.4286
         },
         "1260": {
-          "signals": 114,
-          "correct": 37,
-          "accuracy": 0.3246
+          "signals": 134,
+          "correct": 60,
+          "accuracy": 0.4478
         }
       },
       "pruned": false
@@ -648,70 +643,70 @@
     "candlestick_only": {
       "description": "Only candlestick patterns \u2014 wick/body shape signals",
       "samples_applicable": 3000,
-      "signals_emitted": 272,
-      "correct": 115,
-      "accuracy": 0.4228,
-      "signal_rate": 0.0907,
+      "signals_emitted": 307,
+      "correct": 137,
+      "accuracy": 0.4463,
+      "signal_rate": 0.1023,
       "by_horizon": {
         "5": {
-          "signals": 17,
-          "correct": 6,
-          "accuracy": 0.3529
+          "signals": 27,
+          "correct": 15,
+          "accuracy": 0.5556
         },
         "10": {
-          "signals": 26,
-          "correct": 13,
-          "accuracy": 0.5
+          "signals": 11,
+          "correct": 4,
+          "accuracy": 0.3636
         },
         "20": {
-          "signals": 24,
+          "signals": 29,
           "correct": 11,
-          "accuracy": 0.4583
+          "accuracy": 0.3793
         },
         "30": {
-          "signals": 23,
-          "correct": 8,
-          "accuracy": 0.3478
-        },
-        "45": {
-          "signals": 24,
-          "correct": 11,
-          "accuracy": 0.4583
-        },
-        "60": {
-          "signals": 16,
-          "correct": 8,
+          "signals": 34,
+          "correct": 17,
           "accuracy": 0.5
         },
-        "90": {
-          "signals": 29,
-          "correct": 9,
-          "accuracy": 0.3103
-        },
-        "120": {
-          "signals": 19,
-          "correct": 10,
-          "accuracy": 0.5263
-        },
-        "180": {
+        "45": {
           "signals": 23,
           "correct": 10,
           "accuracy": 0.4348
         },
+        "60": {
+          "signals": 29,
+          "correct": 17,
+          "accuracy": 0.5862
+        },
+        "90": {
+          "signals": 28,
+          "correct": 13,
+          "accuracy": 0.4643
+        },
+        "120": {
+          "signals": 25,
+          "correct": 10,
+          "accuracy": 0.4
+        },
+        "180": {
+          "signals": 28,
+          "correct": 11,
+          "accuracy": 0.3929
+        },
         "252": {
-          "signals": 20,
+          "signals": 24,
           "correct": 6,
-          "accuracy": 0.3
+          "accuracy": 0.25
         },
         "504": {
-          "signals": 24,
-          "correct": 12,
-          "accuracy": 0.5
+          "signals": 27,
+          "correct": 14,
+          "accuracy": 0.5185
         },
         "1260": {
-          "signals": 27,
-          "correct": 11,
-          "accuracy": 0.4074
+          "signals": 22,
+          "correct": 9,
+          "accuracy": 0.4091
         }
       },
       "pruned": false
@@ -719,70 +714,70 @@
     "volume_driven": {
       "description": "Volume-based conviction patterns (breakouts and dry-ups)",
       "samples_applicable": 3000,
-      "signals_emitted": 917,
-      "correct": 383,
-      "accuracy": 0.4177,
-      "signal_rate": 0.3057,
+      "signals_emitted": 985,
+      "correct": 421,
+      "accuracy": 0.4274,
+      "signal_rate": 0.3283,
       "by_horizon": {
         "5": {
-          "signals": 66,
-          "correct": 27,
-          "accuracy": 0.4091
+          "signals": 83,
+          "correct": 31,
+          "accuracy": 0.3735
         },
         "10": {
-          "signals": 88,
-          "correct": 34,
-          "accuracy": 0.3864
+          "signals": 71,
+          "correct": 29,
+          "accuracy": 0.4085
         },
         "20": {
-          "signals": 71,
-          "correct": 20,
-          "accuracy": 0.2817
+          "signals": 74,
+          "correct": 27,
+          "accuracy": 0.3649
         },
         "30": {
-          "signals": 74,
-          "correct": 32,
-          "accuracy": 0.4324
+          "signals": 90,
+          "correct": 35,
+          "accuracy": 0.3889
         },
         "45": {
-          "signals": 79,
-          "correct": 44,
-          "accuracy": 0.557
+          "signals": 80,
+          "correct": 33,
+          "accuracy": 0.4125
         },
         "60": {
-          "signals": 81,
-          "correct": 34,
-          "accuracy": 0.4198
+          "signals": 80,
+          "correct": 40,
+          "accuracy": 0.5
         },
         "90": {
-          "signals": 70,
-          "correct": 39,
-          "accuracy": 0.5571
+          "signals": 85,
+          "correct": 36,
+          "accuracy": 0.4235
         },
         "120": {
-          "signals": 84,
-          "correct": 35,
-          "accuracy": 0.4167
+          "signals": 83,
+          "correct": 45,
+          "accuracy": 0.5422
         },
         "180": {
-          "signals": 84,
-          "correct": 36,
-          "accuracy": 0.4286
+          "signals": 87,
+          "correct": 37,
+          "accuracy": 0.4253
         },
         "252": {
-          "signals": 86,
-          "correct": 32,
-          "accuracy": 0.3721
+          "signals": 88,
+          "correct": 35,
+          "accuracy": 0.3977
         },
         "504": {
-          "signals": 62,
-          "correct": 26,
-          "accuracy": 0.4194
+          "signals": 76,
+          "correct": 31,
+          "accuracy": 0.4079
         },
         "1260": {
-          "signals": 72,
-          "correct": 24,
-          "accuracy": 0.3333
+          "signals": 88,
+          "correct": 42,
+          "accuracy": 0.4773
         }
       },
       "pruned": false
@@ -790,30 +785,30 @@
     "high_confidence": {
       "description": "All patterns but only count signals with confidence >= 0.75",
       "samples_applicable": 3000,
-      "signals_emitted": 205,
-      "correct": 122,
-      "accuracy": 0.5951,
-      "signal_rate": 0.0683,
+      "signals_emitted": 178,
+      "correct": 120,
+      "accuracy": 0.6742,
+      "signal_rate": 0.0593,
       "by_horizon": {
         "5": {
-          "signals": 7,
-          "correct": 5,
-          "accuracy": 0.7143
+          "signals": 5,
+          "correct": 1,
+          "accuracy": 0.2
         },
         "10": {
-          "signals": 10,
-          "correct": 4,
-          "accuracy": 0.4
+          "signals": 4,
+          "correct": 0,
+          "accuracy": 0.0
         },
         "20": {
           "signals": 7,
-          "correct": 2,
-          "accuracy": 0.2857
+          "correct": 3,
+          "accuracy": 0.4286
         },
         "30": {
-          "signals": 15,
-          "correct": 8,
-          "accuracy": 0.5333
+          "signals": 11,
+          "correct": 9,
+          "accuracy": 0.8182
         },
         "45": {
           "signals": 9,
@@ -821,110 +816,110 @@
           "accuracy": 0.6667
         },
         "60": {
-          "signals": 10,
+          "signals": 8,
           "correct": 6,
-          "accuracy": 0.6
-        },
-        "90": {
-          "signals": 21,
-          "correct": 8,
-          "accuracy": 0.381
-        },
-        "120": {
-          "signals": 19,
-          "correct": 15,
-          "accuracy": 0.7895
-        },
-        "180": {
-          "signals": 20,
-          "correct": 14,
-          "accuracy": 0.7
-        },
-        "252": {
-          "signals": 28,
-          "correct": 14,
-          "accuracy": 0.5
-        },
-        "504": {
-          "signals": 24,
-          "correct": 18,
           "accuracy": 0.75
         },
+        "90": {
+          "signals": 14,
+          "correct": 5,
+          "accuracy": 0.3571
+        },
+        "120": {
+          "signals": 9,
+          "correct": 6,
+          "accuracy": 0.6667
+        },
+        "180": {
+          "signals": 22,
+          "correct": 17,
+          "accuracy": 0.7727
+        },
+        "252": {
+          "signals": 21,
+          "correct": 15,
+          "accuracy": 0.7143
+        },
+        "504": {
+          "signals": 31,
+          "correct": 21,
+          "accuracy": 0.6774
+        },
         "1260": {
-          "signals": 35,
-          "correct": 22,
-          "accuracy": 0.6286
+          "signals": 37,
+          "correct": 31,
+          "accuracy": 0.8378
         }
       },
       "pruned": false
     },
     "trend_in_trending_regime": {
       "description": "Trend-following patterns, but only when the market is in a clear bull or bear regime",
-      "samples_applicable": 1622,
-      "signals_emitted": 1417,
-      "correct": 710,
-      "accuracy": 0.5011,
-      "signal_rate": 0.8736,
+      "samples_applicable": 1612,
+      "signals_emitted": 1415,
+      "correct": 723,
+      "accuracy": 0.511,
+      "signal_rate": 0.8778,
       "by_horizon": {
         "5": {
           "signals": 114,
-          "correct": 50,
-          "accuracy": 0.4386
+          "correct": 40,
+          "accuracy": 0.3509
         },
         "10": {
-          "signals": 123,
-          "correct": 50,
-          "accuracy": 0.4065
+          "signals": 119,
+          "correct": 45,
+          "accuracy": 0.3782
         },
         "20": {
-          "signals": 137,
-          "correct": 69,
-          "accuracy": 0.5036
+          "signals": 118,
+          "correct": 49,
+          "accuracy": 0.4153
         },
         "30": {
-          "signals": 123,
-          "correct": 57,
-          "accuracy": 0.4634
+          "signals": 119,
+          "correct": 71,
+          "accuracy": 0.5966
         },
         "45": {
-          "signals": 107,
-          "correct": 54,
-          "accuracy": 0.5047
+          "signals": 113,
+          "correct": 57,
+          "accuracy": 0.5044
         },
         "60": {
-          "signals": 129,
-          "correct": 71,
-          "accuracy": 0.5504
+          "signals": 115,
+          "correct": 65,
+          "accuracy": 0.5652
         },
         "90": {
-          "signals": 113,
-          "correct": 60,
-          "accuracy": 0.531
+          "signals": 117,
+          "correct": 56,
+          "accuracy": 0.4786
         },
         "120": {
-          "signals": 95,
-          "correct": 48,
-          "accuracy": 0.5053
+          "signals": 136,
+          "correct": 69,
+          "accuracy": 0.5074
         },
         "180": {
-          "signals": 118,
-          "correct": 55,
-          "accuracy": 0.4661
+          "signals": 117,
+          "correct": 72,
+          "accuracy": 0.6154
         },
         "252": {
-          "signals": 123,
-          "correct": 64,
-          "accuracy": 0.5203
+          "signals": 120,
+          "correct": 71,
+          "accuracy": 0.5917
         },
         "504": {
-          "signals": 104,
-          "correct": 59,
-          "accuracy": 0.5673
+          "signals": 97,
+          "correct": 54,
+          "accuracy": 0.5567
         },
         "1260": {
-          "signals": 131,
-          "correct": 73,
-          "accuracy": 0.5573
+          "signals": 130,
+          "correct": 74,
+          "accuracy": 0.5692
         }
       },
       "pruned": false
@@ -932,357 +927,353 @@
     "meta_ensemble": {
       "description": "Holistic meta-ensemble: stacked vote across sub-methodologies, weighted by each sub-method's backtest accuracy",
       "samples_applicable": 3000,
-      "signals_emitted": 1170,
-      "correct": 718,
-      "accuracy": 0.6137,
-      "signal_rate": 0.39,
+      "signals_emitted": 1196,
+      "correct": 773,
+      "accuracy": 0.6463,
+      "signal_rate": 0.3987,
       "by_horizon": {
         "30": {
-          "signals": 11,
-          "correct": 7,
-          "accuracy": 0.6364
+          "signals": 164,
+          "correct": 103,
+          "accuracy": 0.628
         },
         "45": {
-          "signals": 104,
-          "correct": 60,
-          "accuracy": 0.5769
+          "signals": 82,
+          "correct": 43,
+          "accuracy": 0.5244
         },
         "60": {
-          "signals": 167,
-          "correct": 95,
-          "accuracy": 0.5689
+          "signals": 192,
+          "correct": 115,
+          "accuracy": 0.599
         },
         "90": {
-          "signals": 150,
-          "correct": 89,
-          "accuracy": 0.5933
+          "signals": 115,
+          "correct": 69,
+          "accuracy": 0.6
         },
         "120": {
-          "signals": 139,
-          "correct": 77,
-          "accuracy": 0.554
+          "signals": 7,
+          "correct": 7,
+          "accuracy": 1.0
         },
         "180": {
-          "signals": 124,
-          "correct": 83,
-          "accuracy": 0.6694
+          "signals": 160,
+          "correct": 112,
+          "accuracy": 0.7
         },
         "252": {
-          "signals": 170,
-          "correct": 103,
-          "accuracy": 0.6059
+          "signals": 162,
+          "correct": 105,
+          "accuracy": 0.6481
         },
         "504": {
-          "signals": 134,
-          "correct": 88,
-          "accuracy": 0.6567
+          "signals": 140,
+          "correct": 96,
+          "accuracy": 0.6857
         },
         "1260": {
-          "signals": 171,
-          "correct": 116,
-          "accuracy": 0.6784
+          "signals": 174,
+          "correct": 123,
+          "accuracy": 0.7069
         }
       },
       "by_regime": {
-        "unknown": {
-          "signals": 319,
-          "correct": 223,
-          "accuracy": 0.6991
-        },
         "bull": {
-          "signals": 753,
-          "correct": 413,
-          "accuracy": 0.5485
+          "signals": 743,
+          "correct": 436,
+          "accuracy": 0.5868
+        },
+        "unknown": {
+          "signals": 322,
+          "correct": 240,
+          "accuracy": 0.7453
         },
         "choppy": {
-          "signals": 62,
-          "correct": 55,
-          "accuracy": 0.8871
+          "signals": 87,
+          "correct": 65,
+          "accuracy": 0.7471
         },
         "bear": {
-          "signals": 36,
-          "correct": 27,
-          "accuracy": 0.75
+          "signals": 44,
+          "correct": 32,
+          "accuracy": 0.7273
         }
       },
       "methodology_contribution_count": {
-        "all": 1170,
-        "trend_following": 1036,
-        "trend_in_trending_regime": 702,
-        "volume_driven": 96,
-        "high_confidence": 156,
-        "mean_reversion": 72,
-        "candlestick_only": 36
+        "all": 1107,
+        "trend_following": 1153,
+        "high_confidence": 141,
+        "trend_in_trending_regime": 715,
+        "candlestick_only": 60,
+        "mean_reversion": 101,
+        "volume_driven": 71
       },
       "sub_methodology_accuracies_used": {
         "all": {
-          "5": 0.4203,
-          "10": 0.4739,
-          "20": 0.4739,
-          "30": 0.5,
-          "45": 0.5392,
-          "60": 0.5223,
-          "90": 0.5209,
-          "120": 0.5,
-          "180": 0.5316,
-          "252": 0.5304,
-          "504": 0.5648,
-          "1260": 0.5764
+          "5": 0.4055,
+          "10": 0.401,
+          "20": 0.4222,
+          "30": 0.5508,
+          "45": 0.4779,
+          "60": 0.5439,
+          "90": 0.516,
+          "120": 0.4744,
+          "180": 0.6462,
+          "252": 0.5903,
+          "504": 0.5604,
+          "1260": 0.6287
         },
         "trend_following": {
-          "5": 0.4158,
-          "10": 0.4488,
-          "20": 0.4787,
-          "30": 0.4977,
-          "45": 0.4754,
-          "60": 0.5473,
-          "90": 0.5263,
-          "120": 0.5294,
-          "180": 0.519,
-          "252": 0.599,
-          "504": 0.6071,
-          "1260": 0.6039
+          "5": 0.3866,
+          "10": 0.3812,
+          "20": 0.4363,
+          "30": 0.5581,
+          "45": 0.5025,
+          "60": 0.5385,
+          "90": 0.533,
+          "120": 0.4907,
+          "180": 0.6378,
+          "252": 0.6048,
+          "504": 0.5944,
+          "1260": 0.6244
         },
         "mean_reversion": {
-          "5": 0.4259,
-          "10": 0.4109,
-          "20": 0.3486,
-          "30": 0.4435,
-          "45": 0.5254,
-          "60": 0.4404,
-          "90": 0.487,
-          "120": 0.4453,
-          "180": 0.4538,
-          "252": 0.4034,
-          "504": 0.39,
-          "1260": 0.3246
+          "5": 0.4237,
+          "10": 0.3839,
+          "20": 0.3445,
+          "30": 0.4286,
+          "45": 0.437,
+          "60": 0.5081,
+          "90": 0.4322,
+          "120": 0.4672,
+          "180": 0.4127,
+          "252": 0.4167,
+          "504": 0.4286,
+          "1260": 0.4478
         },
         "candlestick_only": {
-          "5": 0.3529,
-          "10": 0.5,
-          "20": 0.4583,
-          "30": 0.3478,
-          "45": 0.4583,
-          "60": 0.5,
-          "90": 0.3103,
-          "120": 0.5263,
-          "180": 0.4348,
-          "252": 0.3,
-          "504": 0.5,
-          "1260": 0.4074
+          "5": 0.5556,
+          "10": 0.3636,
+          "20": 0.3793,
+          "30": 0.5,
+          "45": 0.4348,
+          "60": 0.5862,
+          "90": 0.4643,
+          "120": 0.4,
+          "180": 0.3929,
+          "252": 0.25,
+          "504": 0.5185,
+          "1260": 0.4091
         },
         "volume_driven": {
-          "5": 0.4091,
-          "10": 0.3864,
-          "20": 0.2817,
-          "30": 0.4324,
-          "45": 0.557,
-          "60": 0.4198,
-          "90": 0.5571,
-          "120": 0.4167,
-          "180": 0.4286,
-          "252": 0.3721,
-          "504": 0.4194,
-          "1260": 0.3333
+          "5": 0.3735,
+          "10": 0.4085,
+          "20": 0.3649,
+          "30": 0.3889,
+          "45": 0.4125,
+          "60": 0.5,
+          "90": 0.4235,
+          "120": 0.5422,
+          "180": 0.4253,
+          "252": 0.3977,
+          "504": 0.4079,
+          "1260": 0.4773
         },
         "high_confidence": {
-          "5": 0.7143,
-          "10": 0.4,
-          "20": 0.2857,
-          "30": 0.5333,
+          "5": 0.2,
+          "10": 0.0,
+          "20": 0.4286,
+          "30": 0.8182,
           "45": 0.6667,
-          "60": 0.6,
-          "90": 0.381,
-          "120": 0.7895,
-          "180": 0.7,
-          "252": 0.5,
-          "504": 0.75,
-          "1260": 0.6286
+          "60": 0.75,
+          "90": 0.3571,
+          "120": 0.6667,
+          "180": 0.7727,
+          "252": 0.7143,
+          "504": 0.6774,
+          "1260": 0.8378
         },
         "trend_in_trending_regime": {
-          "5": 0.4386,
-          "10": 0.4065,
-          "20": 0.5036,
-          "30": 0.4634,
-          "45": 0.5047,
-          "60": 0.5504,
-          "90": 0.531,
-          "120": 0.5053,
-          "180": 0.4661,
-          "252": 0.5203,
-          "504": 0.5673,
-          "1260": 0.5573
+          "5": 0.3509,
+          "10": 0.3782,
+          "20": 0.4153,
+          "30": 0.5966,
+          "45": 0.5044,
+          "60": 0.5652,
+          "90": 0.4786,
+          "120": 0.5074,
+          "180": 0.6154,
+          "252": 0.5917,
+          "504": 0.5567,
+          "1260": 0.5692
         }
       }
     },
     "consensus_families": {
       "description": "DECORRELATED meta \u2014 patterns grouped into 6 independent families (trend, momentum, volatility, volume, candlestick, relative_strength), each family casts ONE vote. Requires >=3 families agreeing.",
       "samples_applicable": 3000,
-      "signals_emitted": 338,
-      "correct": 190,
-      "accuracy": 0.5621,
-      "signal_rate": 0.1127,
+      "signals_emitted": 416,
+      "correct": 231,
+      "accuracy": 0.5553,
+      "signal_rate": 0.1387,
       "by_horizon": {
         "30": {
-          "signals": 1,
-          "correct": 1,
-          "accuracy": 1.0
+          "signals": 91,
+          "correct": 46,
+          "accuracy": 0.5055
         },
         "45": {
-          "signals": 64,
-          "correct": 35,
-          "accuracy": 0.5469
+          "signals": 57,
+          "correct": 33,
+          "accuracy": 0.5789
         },
         "60": {
-          "signals": 12,
-          "correct": 9,
-          "accuracy": 0.75
+          "signals": 107,
+          "correct": 57,
+          "accuracy": 0.5327
         },
         "90": {
-          "signals": 12,
-          "correct": 8,
-          "accuracy": 0.6667
+          "signals": 2,
+          "correct": 1,
+          "accuracy": 0.5
         },
         "120": {
-          "signals": 72,
-          "correct": 40,
-          "accuracy": 0.5556
+          "signals": 1,
+          "correct": 0,
+          "accuracy": 0.0
         },
         "180": {
-          "signals": 38,
-          "correct": 18,
-          "accuracy": 0.4737
+          "signals": 76,
+          "correct": 41,
+          "accuracy": 0.5395
         },
         "252": {
-          "signals": 1,
-          "correct": 1,
-          "accuracy": 1.0
+          "signals": 66,
+          "correct": 40,
+          "accuracy": 0.6061
         },
         "504": {
-          "signals": 73,
-          "correct": 43,
-          "accuracy": 0.589
-        },
-        "1260": {
-          "signals": 65,
-          "correct": 35,
-          "accuracy": 0.5385
+          "signals": 16,
+          "correct": 13,
+          "accuracy": 0.8125
         }
       },
       "by_regime": {
-        "unknown": {
-          "signals": 74,
-          "correct": 43,
-          "accuracy": 0.5811
-        },
         "bull": {
-          "signals": 220,
-          "correct": 121,
-          "accuracy": 0.55
+          "signals": 285,
+          "correct": 164,
+          "accuracy": 0.5754
+        },
+        "unknown": {
+          "signals": 81,
+          "correct": 41,
+          "accuracy": 0.5062
         },
         "choppy": {
-          "signals": 29,
-          "correct": 19,
-          "accuracy": 0.6552
+          "signals": 36,
+          "correct": 16,
+          "accuracy": 0.4444
         },
         "bear": {
-          "signals": 15,
-          "correct": 7,
-          "accuracy": 0.4667
+          "signals": 14,
+          "correct": 10,
+          "accuracy": 0.7143
         }
       },
       "by_direction": {
         "up": {
-          "signals": 220,
-          "correct": 147,
-          "accuracy": 0.6682
+          "signals": 276,
+          "correct": 172,
+          "accuracy": 0.6232
         },
         "down": {
-          "signals": 118,
-          "correct": 43,
-          "accuracy": 0.3644
+          "signals": 140,
+          "correct": 59,
+          "accuracy": 0.4214
         }
       },
       "family_accuracies_per_horizon": {
-        "relative_strength": {
-          "20": 0.4656,
-          "5": 0.4444,
-          "45": 0.5269,
-          "30": 0.4679,
-          "1260": 0.547,
-          "504": 0.5566,
-          "60": 0.4956,
-          "252": 0.4545,
-          "120": 0.5196,
-          "180": 0.4286,
-          "10": 0.375,
-          "90": 0.4608
-        },
-        "volume": {
-          "120": 0.4167,
-          "45": 0.557,
-          "20": 0.2817,
-          "252": 0.3721,
-          "60": 0.4198,
-          "10": 0.3864,
-          "1260": 0.3333,
-          "90": 0.5652,
-          "180": 0.4217,
-          "30": 0.4324,
-          "5": 0.4091,
-          "504": 0.4194
-        },
         "trend": {
-          "5": 0.4225,
-          "60": 0.5448,
-          "252": 0.6194,
-          "45": 0.4698,
-          "180": 0.5535,
-          "504": 0.6356,
-          "20": 0.4967,
-          "10": 0.482,
-          "90": 0.4857,
-          "120": 0.5532,
-          "1260": 0.6376,
-          "30": 0.5
+          "252": 0.637,
+          "10": 0.403,
+          "30": 0.5342,
+          "504": 0.6202,
+          "120": 0.4675,
+          "45": 0.5287,
+          "60": 0.5325,
+          "180": 0.6513,
+          "5": 0.3776,
+          "1260": 0.6774,
+          "20": 0.4702,
+          "90": 0.5745
+        },
+        "relative_strength": {
+          "252": 0.5317,
+          "30": 0.5556,
+          "120": 0.4885,
+          "45": 0.5243,
+          "1260": 0.4876,
+          "10": 0.4054,
+          "5": 0.3545,
+          "504": 0.4811,
+          "180": 0.5398,
+          "90": 0.4722,
+          "20": 0.3826,
+          "60": 0.5238
         },
         "momentum": {
-          "60": 0.4074,
-          "180": 0.5156,
-          "5": 0.4167,
-          "10": 0.4516,
-          "252": 0.375,
-          "1260": 0.3226,
-          "30": 0.4783,
-          "20": 0.4211,
-          "504": 0.3509,
-          "120": 0.473,
-          "45": 0.5517,
-          "90": 0.5385
+          "30": 0.4627,
+          "1260": 0.4805,
+          "180": 0.3939,
+          "45": 0.4237,
+          "20": 0.3871,
+          "120": 0.381,
+          "5": 0.4906,
+          "60": 0.4815,
+          "504": 0.4394,
+          "90": 0.3393,
+          "252": 0.3934,
+          "10": 0.403
+        },
+        "volume": {
+          "30": 0.3889,
+          "252": 0.3977,
+          "60": 0.5,
+          "45": 0.4125,
+          "120": 0.5422,
+          "1260": 0.4713,
+          "504": 0.4,
+          "5": 0.3735,
+          "90": 0.4167,
+          "180": 0.4253,
+          "20": 0.3699,
+          "10": 0.4143
         },
         "candlestick": {
-          "60": 0.5,
-          "1260": 0.4074,
-          "252": 0.3,
-          "20": 0.4583,
           "504": 0.5,
-          "30": 0.3478,
-          "10": 0.5,
-          "180": 0.4091,
-          "5": 0.3529,
-          "45": 0.4583,
-          "120": 0.5263,
-          "90": 0.3103
+          "45": 0.4348,
+          "120": 0.4167,
+          "180": 0.3929,
+          "30": 0.5,
+          "5": 0.5556,
+          "60": 0.5862,
+          "1260": 0.4091,
+          "90": 0.4643,
+          "20": 0.3929,
+          "252": 0.25,
+          "10": 0.3636
         },
-        "volatility": {}
+        "volatility": {
+          "30": 0.6
+        }
       },
       "family_contribution_count": {
-        "trend": 252,
-        "candlestick": 47,
-        "volume": 57,
-        "relative_strength": 240,
-        "momentum": 83,
-        "volatility": 15
+        "trend": 393,
+        "relative_strength": 344,
+        "candlestick": 62,
+        "volume": 63,
+        "volatility": 20
       },
       "pruned": false
     }
